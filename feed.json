@@ -1,11 +1,20 @@
 {
 	"version": "https://jsonfeed.org/version/1",
 	"title": "Life \u0026 Times",
-	"icon": "https://micro.blog/keithpound/avatar.jpg",
+	"icon": "<no value>",
 	"home_page_url": "https://keithpound.com/",
 	"feed_url": "https://keithpound.com/feed.json",
 	"items": [
 		
+			{
+				"id": "http://KeithPound.micro.blog/2026/12/07/stop-big-chicken-choking-our.html",
+				"title": "Stop Big Chicken Choking our Rivers",
+				"content_html": "<p>Every year, over 1 BILLION chickens are reared in the UK producing 3.5 million tonnes of chicken manure. In many areas there is already more waste than the land can safely absorb. When fields become overloaded, rain washes pollution into rivers, fuelling toxic algal blooms, killing wildlife and devastating precious habitats.</p>\n<p>At the same time, much of the feed used to raise Britain&rsquo;s industrial chickens relies on imported soya linked to the destruction of some of the world&rsquo;s most important rainforests.</p>\n<p>Yet instead of fixing these problems, the Government is backing more industrial chicken production.</p>\n<p>Sign the petition <a href=\"https://you.38degrees.org.uk/petitions/stop-big-chicken-choking-our-rivers\">you.38degrees.org.uk/petitions&hellip;</a></p>\n<img src=\"uploads/2026/17638a8f-39a2-490f-ac96-f5b18c839cee.jpg\" width=\"600\" height=\"279\" alt=\"\">\n",
+				"content_text": "Every year, over 1 BILLION chickens are reared in the UK producing 3.5 million tonnes of chicken manure. In many areas there is already more waste than the land can safely absorb. When fields become overloaded, rain washes pollution into rivers, fuelling toxic algal blooms, killing wildlife and devastating precious habitats.\n\nAt the same time, much of the feed used to raise Britain's industrial chickens relies on imported soya linked to the destruction of some of the world's most important rainforests.\n\nYet instead of fixing these problems, the Government is backing more industrial chicken production. \n\nSign the petition [you.38degrees.org.uk/petitions...](https://you.38degrees.org.uk/petitions/stop-big-chicken-choking-our-rivers)\n\n\n\n<img src=\"uploads/2026/17638a8f-39a2-490f-ac96-f5b18c839cee.jpg\" width=\"600\" height=\"279\" alt=\"\">\n",
+				"date_published": "2026-12-07T18:35:59+00:00",
+				"url": "https://keithpound.com/2026/12/07/stop-big-chicken-choking-our.html",
+				"tags": ["photography","environment"]
+			},
 			{
 				"id": "http://KeithPound.micro.blog/2026/08/17/todays-office.html",
 				
@@ -45,8 +54,8 @@
 			{
 				"id": "http://KeithPound.micro.blog/2025/07/13/on-the-water-at-this.html",
 				
-				"content_html": "<p>On the water at 8:30 this morning to catch the tide</p>\n<p><img src=\"https://keithpound.com/uploads/2025/image-20250713-145928-e41e7f34.jpg\" alt=\"An image of a river taken from a kayak \"></p>\n",
-				"content_text": "On the water at 8:30 this morning to catch the tide\n\n![An image of a river taken from a kayak ](https://keithpound.com/uploads/2025/image-20250713-145928-e41e7f34.jpg)\n",
+				"content_html": "<p>On the water at 8:30 this morning to catch the tide</p>\n<p><img src=\"https://cdn.uploads.micro.blog/38545/2025/image-20250713-145928-e41e7f34.jpg\" alt=\"An image of a river taken from a kayak \"></p>\n",
+				"content_text": "On the water at 8:30 this morning to catch the tide\n\n![An image of a river taken from a kayak ](https://cdn.uploads.micro.blog/38545/2025/image-20250713-145928-e41e7f34.jpg)\n",
 				"date_published": "2025-07-13T13:59:38+00:00",
 				"url": "https://keithpound.com/2025/07/13/on-the-water-at-this.html",
 				"tags": ["photography"]
@@ -72,8 +81,8 @@
 			{
 				"id": "http://KeithPound.micro.blog/2025/06/05/day-reflection-mbjune.html",
 				
-				"content_html": "<p>Day 5: Reflection</p>\n<p><img title=\"IMG_0015.jpg\" src=\"https://keithpound.com/uploads/2025/img-0015.jpg\" alt=\"\" width=\"600\" height=\"600\" border=\"0\" /></p>\n<p>#mbjune 📷</p>\n",
-				"content_text": "<p>Day 5: Reflection</p>\n<p><img title=\"IMG_0015.jpg\" src=\"https://keithpound.com/uploads/2025/img-0015.jpg\" alt=\"\" width=\"600\" height=\"600\" border=\"0\" /></p>\n<p>#mbjune 📷</p>\n",
+				"content_html": "<p>Day 5: Reflection</p>\n<p><img title=\"IMG_0015.jpg\" src=\"https://cdn.uploads.micro.blog/38545/2025/img-0015.jpg\" alt=\"\" width=\"600\" height=\"600\" border=\"0\" /></p>\n<p>#mbjune 📷</p>\n",
+				"content_text": "<p>Day 5: Reflection</p>\n<p><img title=\"IMG_0015.jpg\" src=\"https://cdn.uploads.micro.blog/38545/2025/img-0015.jpg\" alt=\"\" width=\"600\" height=\"600\" border=\"0\" /></p>\n<p>#mbjune 📷</p>\n",
 				"date_published": "2025-06-05T07:44:12+00:00",
 				"url": "https://keithpound.com/2025/06/05/day-reflection-mbjune.html",
 				"tags": ["photography","photoblog challenges"]
@@ -1186,7 +1195,7 @@
 			{
 				"id": "http://KeithPound.micro.blog/2023/03/22/our-government-and.html",
 				
-				"content_html": "<p>Our government and the water companies' lack of effort and urgency about the declining state of our rivers and streams is frustrating. Our rivers are too precious for us to allow them to be polluted by human and farmyard sewage, pesticides and fertilisers.</p>\n<p>This is a photo I took of the River Avon near Topsham Bridge, Hendham, Devon. It looks lovely, doesn&rsquo;t it?</p>\n<img src=\"https://cdn.uploads.micro.blog/38545/2023/0f1d135d86.jpg\" width=\"600\" height=\"337\" alt=\"photo of a river\" />\n<p>However, according to a report in the <em>Kingsbridge &amp; Salcombe Gazette</em>:</p>\n<blockquote>\n<p>South Hams’ beautiful River Avon is one of 20 rivers nationwide that have been highlighted by the Wildlife Trusts as being at particular risk from pollution</p>\n</blockquote>\n<p><a href=\"https://www.kingsbridge-today.co.uk/news/disgraceful-state-of-the-river-avon-602357\">Read the full article here.</a></p>\n",
+				"content_html": "<p>Our government and the water companies&rsquo; lack of effort and urgency about the declining state of our rivers and streams is frustrating. Our rivers are too precious for us to allow them to be polluted by human and farmyard sewage, pesticides and fertilisers.</p>\n<p>This is a photo I took of the River Avon near Topsham Bridge, Hendham, Devon. It looks lovely, doesn&rsquo;t it?</p>\n<img src=\"https://cdn.uploads.micro.blog/38545/2023/0f1d135d86.jpg\" width=\"600\" height=\"337\" alt=\"photo of a river\" />\n<p>However, according to a report in the <em>Kingsbridge &amp; Salcombe Gazette</em>:</p>\n<blockquote>\n<p>South Hams’ beautiful River Avon is one of 20 rivers nationwide that have been highlighted by the Wildlife Trusts as being at particular risk from pollution</p>\n</blockquote>\n<p><a href=\"https://www.kingsbridge-today.co.uk/news/disgraceful-state-of-the-river-avon-602357\">Read the full article here.</a></p>\n",
 				"content_text": "Our government and the water companies' lack of effort and urgency about the declining state of our rivers and streams is frustrating. Our rivers are too precious for us to allow them to be polluted by human and farmyard sewage, pesticides and fertilisers.\n\nThis is a photo I took of the River Avon near Topsham Bridge, Hendham, Devon. It looks lovely, doesn't it?\n \n<img src=\"https://cdn.uploads.micro.blog/38545/2023/0f1d135d86.jpg\" width=\"600\" height=\"337\" alt=\"photo of a river\" />\n\nHowever, according to a report in the *Kingsbridge & Salcombe Gazette*:\n\n> South Hams’ beautiful River Avon is one of 20 rivers nationwide that have been highlighted by the Wildlife Trusts as being at particular risk from pollution\n\n[Read the full article here.](https://www.kingsbridge-today.co.uk/news/disgraceful-state-of-the-river-avon-602357)\n",
 				"date_published": "2023-03-22T10:45:45+00:00",
 				"url": "https://keithpound.com/2023/03/22/our-government-and.html",
@@ -1856,7 +1865,7 @@
 			{
 				"id": "http://KeithPound.micro.blog/2021/10/25/this-is-a.html",
 				
-				"content_html": "<p>This is a disgrace.</p>\n<blockquote>\n<p>Tory MPs have been defending themselves from accusations they have given the go-ahead to water companies to dump raw sewage in rivers.</p>\n</blockquote>\n<p>A proposal from the Lords to the Environment Bill that would have placed legal duties on the companies to reduce discharges was defeated by 265 MPs' votes to 202 last week.</p>\n<p>Source: <a href=\"https://www.bbc.co.uk/news/uk-politics-59040175\">Tory MPs defend votes after uproar over sewage proposals - BBC News</a></p>\n",
+				"content_html": "<p>This is a disgrace.</p>\n<blockquote>\n<p>Tory MPs have been defending themselves from accusations they have given the go-ahead to water companies to dump raw sewage in rivers.</p>\n</blockquote>\n<p>A proposal from the Lords to the Environment Bill that would have placed legal duties on the companies to reduce discharges was defeated by 265 MPs&rsquo; votes to 202 last week.</p>\n<p>Source: <a href=\"https://www.bbc.co.uk/news/uk-politics-59040175\">Tory MPs defend votes after uproar over sewage proposals - BBC News</a></p>\n",
 				"content_text": "This is a disgrace.\n\n> Tory MPs have been defending themselves from accusations they have given the go-ahead to water companies to dump raw sewage in rivers.\n\nA proposal from the Lords to the Environment Bill that would have placed legal duties on the companies to reduce discharges was defeated by 265 MPs' votes to 202 last week.\n\nSource: [Tory MPs defend votes after uproar over sewage proposals - BBC News](https://www.bbc.co.uk/news/uk-politics-59040175)\n",
 				"date_published": "2021-10-25T16:19:27+00:00",
 				"url": "https://keithpound.com/2021/10/25/this-is-a.html",

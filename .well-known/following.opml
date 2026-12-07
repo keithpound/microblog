@@ -2,12 +2,12 @@
 <opml version="2.0">
   <head>
     <title>Follows for @keithpound</title>
-    <dateCreated>Fri, 30 Oct 2026 08:57:55 +0000</dateCreated>
+    <dateCreated>Mon, 7 Dec 2026 18:36:07 +0000</dateCreated>
   </head>
   <body>
     <outline text="Manton Reece (@manton)" htmlUrl="https://manton.org" type="rss" xmlUrl="https://www.manton.org/feed.json"/>
     <outline text="Jonathan Hays (@cheesemaker)" htmlUrl="https://jonhays.me" type="rss" xmlUrl="https://rbcb.micro.blog/authors/cheesemaker/feed.xml"/>
-    <outline text="Daniel Jalkut (@danielpunkass)" htmlUrl="https://bitsplitting.org" type="rss" xmlUrl="http://danielpunkass.micro.blog/feed.json"/>
+    <outline text="Daniel Jalkut (@danielpunkass)" htmlUrl="https://bitsplitting.org" type="rss" xmlUrl="https://danielpunkass.micro.blog/feed.json"/>
     <outline text="Aaron Parecki (@aaronpk)" htmlUrl="https://aaronparecki.com/" type="link" url="https://aaronparecki.com/"/>
     <outline text="Jean MacDonald  (@jean)" htmlUrl="http://micro.welltempered.net" type="rss" xmlUrl="https://welcome.micro.blog/authors/jean/feed.xml"/>
     <outline text="Micro.blog (@help)" htmlUrl="https://micro.blog/activitypub/help" type="rss" xmlUrl="https://micro.camp/authors/help/feed.xml"/>
@@ -21,9 +21,9 @@
     <outline text="The Micro Blog (@the)" htmlUrl="https://micro.blog/the" type="rss" xmlUrl="https://thelinkblog.micro.blog/feed.json"/>
     <outline text="Jacob Gorban (@jacob)" htmlUrl="https://gorban.org" type="rss" xmlUrl="https://gorban.org/feed.json"/>
     <outline text="Des Paroz (@desparoz)" htmlUrl="http://www.desparoz.com" type="rss" xmlUrl="https://desparoz.com/feed/"/>
-    <outline text="Guy (@Guy)" htmlUrl="https://micro.blog/Guy" type="rss" xmlUrl="https://hi-guy-schmidt.raindrop.page/things-76142109/feed"/>
+    <outline text="Guy (@Guy)" htmlUrl="https://micro.blog/Guy" type="rss" xmlUrl="https://thingstoclick.com/feed.json"/>
     <outline text="Sam (Satyajit) Grover (@samgrover)" htmlUrl="https://samgrover.com" type="rss" xmlUrl="https://samgrover.com/feed.json"/>
-    <outline text="ian (@thedimpause)" htmlUrl="https://thedimpau.se" type="rss" xmlUrl="https://glass.photo/thedimpause/rss"/>
+    <outline text="ian (@thedimpause)" htmlUrl="https://thedimpau.se" type="rss" xmlUrl="https://www.crucialtracks.org/profile/thedimpause/feed"/>
     <outline text="//Jason (@Burk)" htmlUrl="https://grepjason.sh" type="rss" xmlUrl="https://burk.micro.blog/feed.json"/>
     <outline text="David Spratte (@spratte)" htmlUrl="https://spratte.net" type="link" url="https://spratte.net"/>
     <outline text="Craig McClellan (@craigmcclellan)" htmlUrl="http://craigmcclellan.com" type="rss" xmlUrl="https://craigmcclellan.com/feed.json"/>
@@ -60,7 +60,7 @@
     <outline text="Elle Newman (@ElleNewman)" htmlUrl="https://micro.blog/ElleNewman" type="rss" xmlUrl="http://ellenewman.com/feed/"/>
     <outline text="Martin Feld (@martinfeld)" htmlUrl="https://feldnotes.com/activitypub/martinfeld" type="rss" xmlUrl="https://loungeruminator.micro.blog/feed.json"/>
     <outline text="Greg Moore (@gregmoore)" htmlUrl="https://blog.gregmoore.me" type="rss" xmlUrl="https://blog.gregmoore.me/feed.json"/>
-    <outline text="Joshua P. Steele (@joshuapsteele)" htmlUrl="https://www.joshuapsteele.com/" type="rss" xmlUrl="https://joshuapsteele.com/notes/feed.json"/>
+    <outline text="Joshua P. Steele (@joshuapsteele)" htmlUrl="https://joshuapsteele.com/" type="rss" xmlUrl="https://buttondown.com/joshuapsteele/rss"/>
     <outline text="Alex Savin (@alexsavin)" htmlUrl="https://micro.blog/alexsavin" type="rss" xmlUrl="http://alexsavin.micro.blog/feed.json"/>
     <outline text="Numeric Citizen (@numericcitizen)" htmlUrl="https://whois.numericcitizen.me" type="rss" xmlUrl="https://perfect-imperfections.numericcitizen.me/feed"/>
     <outline text="Luke M. Perez (@lukemperez)" htmlUrl="https://micro.blog/lukemperez" type="rss" xmlUrl="https://lukemperez.micro.blog/feed.json"/>
@@ -70,7 +70,7 @@
     <outline text="John Peter Harvey (@johnpeterharvey)" htmlUrl="https://micro.blog/johnpeterharvey" type="rss" xmlUrl="https://www.johnpeterharvey.com/feed.json"/>
     <outline text="Micro.blog News (@news)" htmlUrl="https://news.micro.blog/" type="rss" xmlUrl="http://news.micro.blog/feed.json"/>
     <outline text="Miraz Jordan (@custom)" htmlUrl="https://custom.micro.blog/" type="rss" xmlUrl="http://custom.micro.blog/feed.json"/>
-    <outline text="Matt Birchler (@birchtree.me)" htmlUrl="http://birchtree.me/" type="rss" xmlUrl="https://bsky.app/profile/did:plc:rlvb7kulvanb4ii4oivrhuda/rss"/>
+    <outline text="Birchtree (@birchtree.me)" htmlUrl="http://birchtree.me/" type="rss" xmlUrl="https://bsky.app/profile/did:plc:rlvb7kulvanb4ii4oivrhuda/rss"/>
     <outline text="Aaron Aiken (@aa)" htmlUrl="https://cloudbase.day/@aaron" type="rss" xmlUrl="http://aaronaiken.micro.blog/feed.json"/>
     <outline text="tiff (@tiff)" htmlUrl="https://micro.tiffwhite.me" type="link" url="https://micro.tiffwhite.me"/>
     <outline text="Laurence Warner (@warner)" htmlUrl="https://LaurenceWarner.com" type="rss" xmlUrl="https://blog.laurencewarner.com/feed.json"/>
@@ -84,7 +84,7 @@
     <outline text="Nicholas T. Young (@qldnick)" htmlUrl="https://www.nickyoung.blog" type="rss" xmlUrl="https://www.nickyoung.blog/feed.json"/>
     <outline text="Vladimir Campos (@vladcampos@mastodon.social)" htmlUrl="https://mastodon.social/@vladcampos" type="rss" xmlUrl="https://mastodon.social/@vladcampos.rss"/>
     <outline text="Lis Klein (@Lis)" htmlUrl="https://Lis.micro.blog/" type="rss" xmlUrl="https://lis.micro.blog/feed.json"/>
-    <outline text="alexandra wolfe (@alexwolfe)" htmlUrl="https://micro.blog/alexwolfe" type="rss" xmlUrl="https://alexink.ca/feed.json"/>
+    <outline text="alexandra wolfe (@alexwolfe)" htmlUrl="https://micro.blog/alexwolfe" type="rss" xmlUrl="https://alexink.micro.blog/feed.json"/>
     <outline text="DaNanner (@UnfocusedWanderlust)" htmlUrl="https://unfocused-wanderlust.micro.blog/" type="rss" xmlUrl="https://letterboxd.com/dananner/rss/"/>
     <outline text="Jeannie M (@jeannie@social.lol)" htmlUrl="https://social.lol/@jeannie" type="rss" xmlUrl="https://social.lol/@jeannie.rss"/>
     <outline text="Jean (@jean@social.lol)" htmlUrl="https://social.lol/@jean" type="rss" xmlUrl="https://social.lol/@jean.rss"/>
